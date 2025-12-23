@@ -1,16 +1,14 @@
 Judul Proyek:
-Program Informasi Surat Al-Qur'an
+Program Informasi informasi data negara
 
 Deskripsi:
-Program Python ini menggunakan Public API equran.id untuk menampilkan
-daftar surat Al-Qur'an dan detail ayat berdasarkan input pengguna.
-
-API:
-https://equran.id/api/v2/surat
+Program Python ini menggunakan Public API untuk menampilkan
+daftar negara dan negara di benua mana berdasarkan input pengguna.
 
 Fitur:
-1. Menampilkan daftar seluruh surat
-2. Pencarian surat berdasarkan nomor
+1. Tampilkan Semua Negara (Total Data: 250)
+2. 🔎 Filter Negara Berdasarkan Wilayah (Fitur Tambahan)
+3. Keluar dari Program
 
 Bahasa:
 Python 3
